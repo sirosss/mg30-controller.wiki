@@ -9,12 +9,12 @@ The primary goals of **MG-30 Controller** app are
 * Features mainly for live use (for tweaking or making presets, the unit interface and QuickTone program provided by NUX are the better choices)
 * Free to use and customize through open source license, [GNU GPLv3](https://www.gnu.org/licenses/gpl-3.0.en.html)
 
-## System Requirements
+# System Requirements
 * Android device with Android OS version 7 or above
 * OTG USB cable/hub and OTG support on Android for MIDI over USB
 * NUX MG-30 with firmware version 4.0.3
 
-## How to Connect
+# How to Connect
 1. Download and install **MG-30 Controller** app from [the release section](https://github.com/sirosss/mg30-controller/releases) on the Android device.
 1. Connect MG-30 to the Android device with OTG USB cable/hub.
 1. Turn on MG-30.
